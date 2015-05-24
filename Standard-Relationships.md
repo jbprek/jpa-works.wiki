@@ -16,7 +16,7 @@ Key terms : *Single Value Association*, *Collection Value Association*.
 ###1. <a name="SRO2OU">**One to One unidirectional**</a>, see project rel_one2one_uni
 
     Relationship of Employee and ParkingLot:
-    
+    ```java
         @Entity
         public class Employee {
             @Id private long id;        
@@ -29,7 +29,7 @@ Key terms : *Single Value Association*, *Collection Value Association*.
         public class ParkingLotEntity {
             @Id private long id;
             ...
-
+     ```
     Note: It's possible for two Employess to refer to the same ParkingLot
 
     
